@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>АвтоМастер Минск — СТО и автосервис</title>
+  <style>
+    :root {
+      --bg: #f6f8fc;
+      --white: #ffffff;
+      --ink: #111827;
+      --muted: #4b5563;
+      --line: #e5e7eb;
+      --brand: #2563eb;
+      --brand-dark: #1d4ed8;
+      --accent: #16a34a;
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      background: var(--bg); color: var(--ink); line-height: 1.5;
+    }
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+    header {
+      background: var(--white); border-bottom: 1px solid var(--line);
+      position: sticky; top: 0; z-index: 20;
+    }
+    .nav {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 16px; padding: 14px 0;
+    }
+    .logo { font-weight: 800; font-size: 1.15rem; }
+    .logo span { color: var(--brand); }
+    .nav-right { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+    .phone { font-weight: 700; color: var(--ink); text-decoration: none; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 12px 22px; border-radius: 11px; border: none; cursor: pointer;
+      font-weight: 700; font-size: 0.96rem; text-decoration: none; transition: 0.16s ease;
+    }
+    .btn-primary { background: var(--brand); color: #fff; }
+    .btn-primary:hover { background: var(--brand-dark); }
+    .btn-outline { background: var(--white); color: var(--ink); border: 1px solid var(--line); }
+    .hero {
+      padding: 56px 0 44px;
+      display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 28px; align-items: center;
+    }
+    @media (max-width: 820px) { .hero { grid-template-columns: 1fr; padding: 36px 0; } }
+    .pill {
+      display: inline-block; background: #dbeafe; color: #1e40af;
+      font-weight: 700; font-size: 0.82rem; padding: 5px 12px; border-radius: 999px; margin-bottom: 14px;
+    }
+    h1 { font-size: clamp(1.9rem, 4vw, 2.85rem); line-height: 1.14; margin-bottom: 14px; letter-spacing: -0.025em; }
+    .hero p { color: var(--muted); font-size: 1.05rem; margin-bottom: 22px; }
+    .bullets { list-style: none; display: grid; gap: 8px; margin-bottom: 24px; font-weight: 600; font-size: 0.95rem; }
+    .bullets li::before { content: "✓ "; color: var(--accent); }
+    .hero-card {
+      background: var(--white); border: 1px solid var(--line);
+      border-radius: var(--radius); padding: 24px; box-shadow: 0 12px 30px rgba(17, 24, 39, 0.06);
+    }
+    .hero-card h3 { margin-bottom: 6px; font-size: 1.2rem; }
+    .hero-card .hint { color: var(--muted); font-size: 0.88rem; margin-bottom: 14px; }
+    input, select, textarea {
+      width: 100%; padding: 11px 12px; border-radius: 10px;
+      border: 1px solid var(--line); font-size: 0.95rem; margin-bottom: 10px; background: #fff;
+    }
+    input:focus, select:focus, textarea:focus { outline: 2px solid #bfdbfe; border-color: var(--brand); }
+    section { padding: 40px 0; }
+    h2 { font-size: clamp(1.4rem, 3vw, 1.9rem); margin-bottom: 8px; letter-spacing: -0.02em; }
+    .sub { color: var(--muted); margin-bottom: 22px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+    .card {
+      background: var(--white); border: 1px solid var(--line);
+      border-radius: var(--radius); padding: 20px; display: flex; flex-direction: column;
+    }
+    .card h3 { font-size: 1.08rem; margin-bottom: 6px; }
+    .card p { color: var(--muted); font-size: 0.9rem; margin-bottom: 12px; }
+    .card .price { margin-top: auto; font-weight: 800; color: var(--brand); font-size: 1.15rem; }
+    .quiz-box {
+      background: var(--white); border: 1px solid var(--line);
+      border-radius: var(--radius); padding: 28px; box-shadow: 0 10px 26px rgba(17, 24, 39, 0.04);
+    }
+    .progress { height: 8px; background: #e5e7eb; border-radius: 999px; overflow: hidden; margin: 12px 0 20px; }
+    .progress > div { height: 100%; background: var(--brand); transition: width 0.25s ease; }
+    .options { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; margin: 14px 0 20px; }
+    .opt {
+      border: 1.5px solid var(--line); border-radius: 12px; padding: 14px;
+      cursor: pointer; background: #fff; text-align: left; font-weight: 600; transition: 0.14s ease;
+    }
+    .opt:hover { border-color: var(--brand); }
+    .opt.active { border-color: var(--brand); background: #eff6ff; color: #1e40af; }
+    .quiz-nav { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+    .modal-backdrop {
+      position: fixed; inset: 0; background: rgba(17, 24, 39, 0.55);
+      display: none; align-items: center; justify-content: center; padding: 20px; z-index: 50;
+    }
+    .modal {
+      background: #fff; border-radius: 16px; max-width: 460px; width: 100%; padding: 24px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.22);
+    }
+    .modal pre {
+      background: #f3f4f6; padding: 12px; border-radius: 10px;
+      font-size: 0.85rem; white-space: pre-wrap; margin: 12px 0 16px;
+    }
+    footer {
+      border-top: 1px solid var(--line); background: var(--white);
+      padding: 24px 0; margin-top: 28px; color: var(--muted); font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <script>
+    // =========================================================================
+    // ЕДИНЫЙ КОНФИГ ДЛЯ БЫСТРОЙ ПЕРЕДЕЛКИ ПОД ЛЮБОЙ БИЗНЕС ЗА 5 МИНУТ
+    // =========================================================================
+    const SITE_CONFIG = {
+      businessName: "АвтоМастер",
+      city: "Минск",
+      badge: "Работаем ежедневно 09:00–21:00 • Гарантия до 12 мес.",
+      headline: "Ремонт и ТО автомобилей в Минске без навязывания лишних услуг",
+      subtitle: "Диагностика в день обращения, фиксированная смета до начала работ и фотоотчёт в мессенджер.",
+      bullets: [
+        "Точная цена до старта работ",
+        "Запчасти в наличии и под заказ",
+        "Оплата картой, наличными или безналом"
+      ],
+      phoneDisplay: "+375 (29) 123-45-67",
+      phoneHref: "+375291234567",
+      address: "г. Минск, ул. Притыцкого, 00 (пример)",
+      services: [
+        { title: "Плановое ТО и замена масла", desc: "Масло, фильтры, осмотр ходовой по чек-листу.", price: "от 95 BYN" },
+        { title: "Компьютерная диагностика", desc: "Чтение ошибок, проверка систем, рекомендации.", price: "от 45 BYN" },
+        { title: "Ремонт подвески и тормозов", desc: "Рычаги, амортизаторы, колодки, диски.", price: "от 60 BYN" },
+        { title: "Электрика и кондиционеры", desc: "Поиск утечек, заправка фреоном, ремонт проводки.", price: "от 70 BYN" }
+      ],
+      quizSteps: [
+        {
+          title: "1. Какая услуга нужна?",
+          options: ["Плановое ТО", "Диагностика", "Подвеска / тормоза", "Другое"]
+        },
+        {
+          title: "2. Тип автомобиля?",
+          options: ["Легковой седан/хэтчбек", "Кроссовер / внедорожник", "Микроавтобус / коммерч."]
+        },
+        {
+          title: "3. Когда удобно приехать?",
+          options: ["Сегодня / завтра", "На этой неделе", "Просто узнать цену"]
+        }
+      ],
+      // Для реальной отправки в Telegram укажите токен и chat_id владельца.
+      // Пока стоят заглушки — форма работает в красивом ДЕМО-режиме (без ошибок!).
+      telegramBotToken: "REPLACE_WITH_BOT_TOKEN",
+      telegramChatId: "REPLACE_WITH_CHAT_ID",
+      policyNote: "Отправляя форму, вы соглашаетесь на обработку контактных данных оператором (укажите политику заказчика)."
+    };
+  </script>
+
+  <header>
+    <div class="container nav">
+      <div class="logo" id="logoText">АвтоМастер <span>Минск</span></div>
+      <div class="nav-right">
+        <a class="phone" id="topPhone" href="#">+375 (29) 123-45-67</a>
+        <a class="btn btn-primary" href="#quiz">Рассчитать стоимость</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <div class="pill" id="heroBadge">Работаем ежедневно</div>
+        <h1 id="heroTitle">Заголовок</h1>
+        <p id="heroSub">Подзаголовок</p>
+        <ul class="bullets" id="heroBullets"></ul>
+        <div style="display:flex; gap:12px; flex-wrap:wrap;">
+          <a href="#quiz" class="btn btn-primary">Пройти расчёт за 30 секунд</a>
+          <a href="#services" class="btn btn-outline">Прайс и услуги</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h3>Быстрая запись</h3>
+        <div class="hint">Перезвоним за 15 минут и назовём точную вилку цены.</div>
+        <form id="quickForm">
+          <input type="text" name="name" placeholder="Ваше имя" required />
+          <input type="tel" name="phone" placeholder="+375 (__) ___-__-__" required />
+          <input type="text" name="comment" placeholder="Марка авто / что беспокоит" />
+          <button class="btn btn-primary" style="width:100%;" type="submit">Отправить заявку</button>
+          <p id="policyText" style="font-size:0.75rem; color:var(--muted); margin-top:8px;"></p>
+        </form>
+      </div>
+    </section>
+
+    <section id="services">
+      <h2>Основные услуги и цены</h2>
+      <p class="sub">Итоговая стоимость согласуется до начала работ.</p>
+      <div class="grid" id="servicesGrid"></div>
+    </section>
+
+    <section id="quiz">
+      <div class="quiz-box">
+        <h2>Калькулятор-квиз: 3 шага до расчёта</h2>
+        <p class="sub" id="quizSubtitle">Ответьте на 3 вопроса — заявка сразу улетит мастеру в Telegram.</p>
+        <div class="progress"><div id="quizBar" style="width:25%;"></div></div>
+        <div id="quizBody"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px;">
+      <div id="footerAddress">г. Минск</div>
+      <div id="footerCopy">© 2026 Демо-шаблон</div>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="modal">
+    <div class="modal">
+      <h3 id="modalTitle">Заявка принята!</h3>
+      <p id="modalDesc" style="color:var(--muted); font-size:0.9rem; margin-top:6px;"></p>
+      <pre id="modalPreview"></pre>
+      <button class="btn btn-primary" style="width:100%;" id="modalClose">Понятно</button>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      document.title = `${SITE_CONFIG.businessName} ${SITE_CONFIG.city}`;
+      document.getElementById("logoText").innerHTML =
+        `${SITE_CONFIG.businessName} <span>${SITE_CONFIG.city}</span>`;
+      document.getElementById("topPhone").textContent = SITE_CONFIG.phoneDisplay;
+      document.getElementById("topPhone").href = "tel:" + SITE_CONFIG.phoneHref;
+      document.getElementById("heroBadge").textContent = SITE_CONFIG.badge;
+      document.getElementById("heroTitle").textContent = SITE_CONFIG.headline;
+      document.getElementById("heroSub").textContent = SITE_CONFIG.subtitle;
+      document.getElementById("policyText").textContent = SITE_CONFIG.policyNote;
+      document.getElementById("footerAddress").textContent = SITE_CONFIG.address;
+      document.getElementById("footerCopy").textContent =
+        `© 2026 ${SITE_CONFIG.businessName} (${SITE_CONFIG.city})`;
+
+      const ul = document.getElementById("heroBullets");
+      SITE_CONFIG.bullets.forEach((b) => {
+        const li = document.createElement("li");
+        li.textContent = b;
+        ul.appendChild(li);
+      });
+
+      const grid = document.getElementById("servicesGrid");
+      SITE_CONFIG.services.forEach((s) => {
+        const card = document.createElement("div");
+        card.className = "card";
+        card.innerHTML = `<h3>${s.title}</h3><p>${s.desc}</p><div class="price">${s.price}</div>`;
+        grid.appendChild(card);
+      });
+
+      const modal = document.getElementById("modal");
+      document.getElementById("modalClose").addEventListener("click", () => {
+        modal.style.display = "none";
+      });
+
+      async function sendLead(payloadText) {
+        const token = SITE_CONFIG.telegramBotToken;
+        const chatId = SITE_CONFIG.telegramChatId;
+        const isPlaceholder =
+          !token || !chatId || token.startsWith("REPLACE_") || chatId.startsWith("REPLACE_");
+
+        if (isPlaceholder) {
+          document.getElementById("modalTitle").textContent = "Демо-режим: заявка сформирована";
+          document.getElementById("modalDesc").textContent =
+            "После подключения вашего Telegram-бота эта заявка мгновенно придёт владельцу в чат:";
+          document.getElementById("modalPreview").textContent = payloadText;
+          modal.style.display = "flex";
+          return;
+        }
+
+        try {
+          const resp = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ chat_id: chatId, text: payloadText })
+          });
+          if (!resp.ok) throw new Error("Telegram API error");
+          document.getElementById("modalTitle").textContent = "Заявка отправлена!";
+          document.getElementById("modalDesc").textContent = "Менеджер получил данные и скоро свяжется с вами.";
+          document.getElementById("modalPreview").textContent = payloadText;
+          modal.style.display = "flex";
+        } catch (err) {
+          document.getElementById("modalTitle").textContent = "Не удалось отправить";
+          document.getElementById("modalDesc").textContent =
+            `Пожалуйста, позвоните нам напрямую: ${SITE_CONFIG.phoneDisplay}`;
+          document.getElementById("modalPreview").textContent = String(err);
+          modal.style.display = "flex";
+        }
+      }
+
+      document.getElementById("quickForm").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const fd = new FormData(e.target);
+        const text =
+          `🔔 Заявка с сайта (${SITE_CONFIG.businessName})\n` +
+          `Имя: ${fd.get("name")}\n` +
+          `Телефон: ${fd.get("phone")}\n` +
+          `Комментарий: ${fd.get("comment") || "-"}`;
+        sendLead(text);
+        e.target.reset();
+      });
+
+      // Interactive 3-step quiz
+      let stepIdx = 0;
+      const answers = [];
+      const quizBody = document.getElementById("quizBody");
+      const quizBar = document.getElementById("quizBar");
+
+      function renderQuiz() {
+        const total = SITE_CONFIG.quizSteps.length;
+        const pct = Math.min(100, Math.round(((stepIdx + 1) / (total + 1)) * 100));
+        quizBar.style.width = `${pct}%`;
+
+        if (stepIdx < total) {
+          const st = SITE_CONFIG.quizSteps[stepIdx];
+          quizBody.innerHTML = "";
+          const title = document.createElement("h3");
+          title.textContent = st.title;
+          quizBody.appendChild(title);
+
+          const opts = document.createElement("div");
+          opts.className = "options";
+          st.options.forEach((label) => {
+            const btn = document.createElement("button");
+            btn.type = "button";
+            btn.className = "opt" + (answers[stepIdx] === label ? " active" : "");
+            btn.textContent = label;
+            btn.addEventListener("click", () => {
+              answers[stepIdx] = label;
+              stepIdx += 1;
+              renderQuiz();
+            });
+            opts.appendChild(btn);
+          });
+          quizBody.appendChild(opts);
+
+          const nav = document.createElement("div");
+          nav.className = "quiz-nav";
+          const back = document.createElement("button");
+          back.type = "button";
+          back.className = "btn btn-outline";
+          back.textContent = "← Назад";
+          back.disabled = stepIdx === 0;
+          back.addEventListener("click", () => {
+            stepIdx = Math.max(0, stepIdx - 1);
+            renderQuiz();
+          });
+          const hint = document.createElement("span");
+          hint.style.color = "var(--muted)";
+          hint.style.fontSize = "0.9rem";
+          hint.textContent = `Шаг ${stepIdx + 1} из ${total}`;
+          nav.append(back, hint);
+          quizBody.appendChild(nav);
+        } else {
+          quizBody.innerHTML = `
+            <h3>Готово! Куда отправить предварительный расчёт?</h3>
+            <p class="sub" style="margin-bottom:12px;">Вы выбрали: ${answers.join(" → ")}</p>
+            <form id="quizForm">
+              <input type="text" name="name" placeholder="Ваше имя" required />
+              <input type="tel" name="phone" placeholder="+375 (__) ___-__-__" required />
+              <div class="quiz-nav">
+                <button type="button" class="btn btn-outline" id="quizRestart">Заново</button>
+                <button type="submit" class="btn btn-primary">Получить расчёт</button>
+              </div>
+            </form>
+          `;
+          document.getElementById("quizRestart").addEventListener("click", () => {
+            stepIdx = 0;
+            renderQuiz();
+          });
+          document.getElementById("quizForm").addEventListener("submit", (e) => {
+            e.preventDefault();
+            const fd = new FormData(e.target);
+            const text =
+              `🧮 Заявка из квиза (${SITE_CONFIG.businessName})\n` +
+              answers.map((a, i) => `${SITE_CONFIG.quizSteps[i].title} ${a}`).join("\n") +
+              `\nИмя: ${fd.get("name")}\nТелефон: ${fd.get("phone")}`;
+            sendLead(text);
+            stepIdx = 0;
+            answers.length = 0;
+            renderQuiz();
+          });
+        }
+      }
+
+      renderQuiz();
+    })();
+  </script>
+</body>
+</html>
