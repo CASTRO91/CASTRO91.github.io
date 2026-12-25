@@ -1,0 +1,1809 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>СТО Рем100сервис - ремонт подвески, тормозов, ГРМ и сцепления в Минске</title>
+  <meta name="description" content="СТО Рем100сервис в Минске, ул. Владислава Сырокомли, 7. Развал-схождение, ремонт подвески, тормозов, глушителей, замена масла, ГРМ и сцепления. Телефон: +375 29 650-75-09." />
+  <meta property="og:title" content="СТО Рем100сервис - ремонт подвески, тормозов, ГРМ и сцепления в Минске" />
+  <meta property="og:description" content="Минск, ул. Владислава Сырокомли, 7. Развал-схождение, ремонт подвески, тормозов, глушителей, замена масла, ГРМ и сцепления. Запись: +375 29 650-75-09." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%239b2c2c'/%3E%3Ctext x='16' y='21' font-family='Arial,sans-serif' font-size='12' font-weight='700' text-anchor='middle' fill='%23ffffff'%3E100%3C/text%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --bg: #f6f4f1;
+      --surface: #ffffff;
+      --surface-warm: #faf8f6;
+      --graphite: #202124;
+      --graphite-soft: #313338;
+      --ink: #202124;
+      --ink-soft: #50535a;
+      --ink-muted: #6c7078;
+      --line: #ddd8d1;
+      --line-strong: #c8c1b8;
+      --accent: #9b2c2c;
+      --accent-dark: #7d2222;
+      --accent-soft: #f7eceb;
+      --accent-border: #dfbebe;
+      --radius: 8px;
+      --container: 1140px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+      overflow-x: hidden;
+    }
+
+    body {
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+      font-size: 16px;
+      overflow-x: hidden;
+    }
+
+    svg {
+      display: block;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header */
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--line);
+      position: sticky;
+      top: 0;
+      z-index: 30;
+    }
+
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 66px;
+      padding: 10px 0;
+    }
+
+    .wordmark {
+      text-decoration: none;
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      color: var(--ink);
+      min-width: 0;
+      white-space: nowrap;
+    }
+
+    .wordmark strong {
+      font-size: 1.18rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .wordmark strong span {
+      color: var(--accent);
+    }
+
+    .wordmark small {
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--ink-soft);
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .nav-ig {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 11px;
+      border-radius: 6px;
+      border: 1px solid var(--line-strong);
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .nav-ig:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .nav-ig svg {
+      width: 15px;
+      height: 15px;
+    }
+
+    .nav-phone {
+      text-decoration: none;
+      font-weight: 700;
+      color: var(--ink);
+      font-size: 0.96rem;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .nav-phone:hover {
+      color: var(--accent);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: var(--radius);
+      border: 1px solid transparent;
+      font-family: inherit;
+      font-size: 0.94rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+      line-height: 1.25;
+      white-space: nowrap;
+    }
+
+    .btn svg {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+    }
+
+    .btn-accent {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-accent:hover {
+      background: var(--accent-dark);
+    }
+
+    .btn-light-outline {
+      background: transparent;
+      color: #f3f1ee;
+      border-color: rgba(255, 255, 255, 0.28);
+    }
+
+    .btn-light-outline:hover {
+      border-color: #ffffff;
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .btn-outline {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--line-strong);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .btn-sm {
+      padding: 8px 14px;
+      font-size: 0.86rem;
+    }
+
+    .btn-block {
+      width: 100%;
+    }
+
+    /* Hero: Graphite band with brick-red structural bar */
+    .hero {
+      background: var(--graphite);
+      color: #f5f3f0;
+      padding: 52px 0 44px;
+      border-bottom: 4px solid var(--accent);
+    }
+
+    .hero-wrap {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.65fr);
+      gap: 32px;
+      align-items: end;
+    }
+
+    .hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: #e4b4b2;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+
+    .hero-kicker::before {
+      content: "";
+      width: 22px;
+      height: 2px;
+      background: var(--accent);
+      display: inline-block;
+    }
+
+    h1 {
+      font-size: clamp(1.82rem, 3.8vw, 2.75rem);
+      line-height: 1.14;
+      letter-spacing: -0.025em;
+      color: #ffffff;
+      font-weight: 700;
+      margin-bottom: 14px;
+      max-width: 18ch;
+    }
+
+    .hero-lead {
+      font-size: 1.03rem;
+      color: #cfcac3;
+      max-width: 56ch;
+      margin-bottom: 22px;
+    }
+
+    .hero-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 26px;
+    }
+
+    .hero-tags span {
+      font-size: 0.82rem;
+      color: #e6e2dc;
+      background: var(--graphite-soft);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 5px 10px;
+      border-radius: 4px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .hero-card {
+      background: #292b30;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      display: grid;
+      gap: 14px;
+    }
+
+    .hc-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .hc-row:last-child {
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .hc-label {
+      font-size: 0.82rem;
+      color: #b4afa8;
+    }
+
+    .hc-val {
+      font-size: 1rem;
+      font-weight: 700;
+      color: #ffffff;
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .hc-val a {
+      color: #ffffff;
+      text-decoration: none;
+    }
+
+    .hc-val a:hover {
+      color: #eab3b0;
+      text-decoration: underline;
+    }
+
+    .hc-star {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    /* Sections */
+    .section {
+      padding: 52px 0;
+    }
+
+    .section-alt {
+      background: var(--surface);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .section-header {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.42rem, 2.7vw, 1.85rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+
+    .section-header p {
+      font-size: 0.94rem;
+      color: var(--ink-soft);
+      max-width: 58ch;
+    }
+
+    .note-pill {
+      font-size: 0.83rem;
+      color: var(--accent-dark);
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-weight: 500;
+    }
+
+    /* Filter tabs */
+    .filter-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .tab-btn {
+      padding: 8px 14px;
+      border-radius: 6px;
+      border: 1px solid var(--line-strong);
+      background: var(--surface);
+      color: var(--ink-soft);
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+
+    .tab-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .tab-btn.active {
+      background: var(--graphite);
+      border-color: var(--graphite);
+      color: #ffffff;
+    }
+
+    /* 2-col services grid */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .srv-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--accent);
+      border-radius: var(--radius);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .srv-card.hidden {
+      display: none;
+    }
+
+    .srv-card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .srv-card h3 {
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 2px;
+    }
+
+    .srv-cat {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--ink-muted);
+      font-weight: 600;
+    }
+
+    .srv-price-box {
+      text-align: right;
+      flex-shrink: 0;
+    }
+
+    .srv-price {
+      font-size: 1.06rem;
+      font-weight: 700;
+      color: var(--accent);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .srv-hint {
+      font-size: 0.74rem;
+      color: var(--ink-muted);
+      line-height: 1.2;
+    }
+
+    .srv-card p {
+      font-size: 0.91rem;
+      color: var(--ink-soft);
+      line-height: 1.44;
+    }
+
+    .srv-card-foot {
+      margin-top: auto;
+      padding-top: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-top: 1px solid #ede9e3;
+    }
+
+    .srv-card-foot span {
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+    }
+
+    .srv-action {
+      background: none;
+      border: none;
+      color: var(--accent);
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+      padding: 4px 0;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .srv-action:hover {
+      color: var(--accent-dark);
+    }
+
+    /* Split Quiz Layout */
+    .quiz-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.22fr);
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: var(--surface-warm);
+    }
+
+    .quiz-aside {
+      background: var(--graphite);
+      color: #f3f1ee;
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .quiz-aside h2 {
+      font-size: 1.38rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      line-height: 1.25;
+    }
+
+    .quiz-aside p {
+      font-size: 0.9rem;
+      color: #c8c3bc;
+      margin-bottom: 18px;
+    }
+
+    .tracker-list {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+    }
+
+    .tracker-item {
+      display: grid;
+      grid-template-columns: 26px minmax(0, 1fr);
+      gap: 10px;
+      align-items: start;
+      font-size: 0.89rem;
+      color: #a9a49c;
+    }
+
+    .tracker-item.active {
+      color: #ffffff;
+    }
+
+    .tracker-item.done {
+      color: #e6e2dc;
+    }
+
+    .tracker-dot {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      display: grid;
+      place-items: center;
+      font-size: 0.78rem;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .tracker-item.active .tracker-dot {
+      border-color: var(--accent);
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .tracker-item.done .tracker-dot {
+      border-color: #9b2c2c;
+      background: rgba(155, 44, 44, 0.28);
+      color: #ffffff;
+    }
+
+    .tracker-val {
+      display: block;
+      font-size: 0.8rem;
+      color: #e4b4b2;
+      margin-top: 2px;
+    }
+
+    .quiz-aside-foot {
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      padding-top: 14px;
+      font-size: 0.84rem;
+      color: #c8c3bc;
+    }
+
+    .quiz-aside-foot a {
+      color: #ffffff;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .quiz-aside-foot a:hover {
+      text-decoration: underline;
+    }
+
+    .quiz-main {
+      padding: 28px;
+      background: var(--surface);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .quiz-step-label {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .quiz-question {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 18px;
+    }
+
+    .quiz-options {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+
+    .quiz-opt {
+      padding: 13px 14px;
+      border-radius: 6px;
+      border: 1px solid var(--line-strong);
+      background: var(--surface-warm);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 0.92rem;
+      font-weight: 600;
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      transition: border-color 0.14s ease, background-color 0.14s ease;
+    }
+
+    .quiz-opt:hover {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .quiz-opt.selected {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      color: var(--accent-dark);
+    }
+
+    .quiz-opt-price {
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      font-weight: 500;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .quiz-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    /* Form elements */
+    .field {
+      margin-bottom: 12px;
+    }
+
+    .field label {
+      display: block;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 5px;
+    }
+
+    input[type="text"],
+    input[type="tel"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 11px 12px;
+      border: 1px solid var(--line-strong);
+      border-radius: 6px;
+      background: var(--surface);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 0.95rem;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 76px;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 2px rgba(155, 44, 44, 0.14);
+    }
+
+    .form-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .form-legal {
+      font-size: 0.77rem;
+      color: var(--ink-muted);
+      margin-top: 10px;
+      line-height: 1.4;
+    }
+
+    /* Bottom Contacts + Quick Form */
+    .booking-section-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+      gap: 24px;
+      align-items: start;
+    }
+
+    .contact-card,
+    .form-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 26px;
+    }
+
+    .contact-card h2,
+    .form-card h2 {
+      font-size: 1.32rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .card-sub {
+      font-size: 0.92rem;
+      color: var(--ink-soft);
+      margin-bottom: 18px;
+    }
+
+    .contact-list {
+      display: grid;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .contact-item-label {
+      font-size: 0.77rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-muted);
+      margin-bottom: 2px;
+    }
+
+    .contact-item-value {
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .contact-item-value a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .contact-item-value a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    .contact-buttons {
+      display: grid;
+      gap: 10px;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--graphite);
+      color: #bdb8b1;
+      padding: 22px 0;
+      font-size: 0.84rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      color: #e5e1dc;
+      text-decoration: none;
+    }
+
+    .footer-links a:hover {
+      text-decoration: underline;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(24, 25, 28, 0.62);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      overflow-y: auto;
+      z-index: 60;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      width: 100%;
+      max-width: 490px;
+      max-height: calc(100dvh - 32px);
+      overflow-y: auto;
+      background: var(--surface);
+      border-radius: var(--radius);
+      border: 1px solid var(--line-strong);
+      border-top: 4px solid var(--accent);
+      padding: 24px;
+      box-shadow: 0 20px 48px rgba(0, 0, 0, 0.24);
+    }
+
+    .modal-tag {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent-dark);
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      padding: 3px 8px;
+      border-radius: 4px;
+      margin-bottom: 10px;
+    }
+
+    .modal-box h3 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .modal-desc {
+      font-size: 0.9rem;
+      color: var(--ink-soft);
+      margin-bottom: 14px;
+    }
+
+    .modal-pre {
+      background: var(--surface-warm);
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 12px 14px;
+      font-family: inherit;
+      font-size: 0.88rem;
+      color: var(--ink);
+      white-space: pre-wrap;
+      line-height: 1.48;
+      margin-bottom: 16px;
+      max-height: 45vh;
+      overflow-y: auto;
+      overflow-wrap: anywhere;
+    }
+
+    .modal-btns {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .modal-close-row {
+      margin-top: 10px;
+    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .nav-links {
+        display: none;
+      }
+
+      .hero-wrap,
+      .quiz-layout,
+      .booking-section-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .container {
+        padding: 0 14px;
+      }
+
+      .nav-phone,
+      .wordmark small {
+        display: none;
+      }
+
+      .hero {
+        padding: 34px 0 30px;
+      }
+
+      .hero-actions .btn {
+        width: 100%;
+      }
+
+      .section {
+        padding: 36px 0;
+      }
+
+      .quiz-aside,
+      .quiz-main,
+      .contact-card,
+      .form-card,
+      .modal-box {
+        padding: 18px 16px;
+      }
+
+      .contact-buttons .btn,
+      .hero-actions .btn,
+      .modal-btns .btn {
+        white-space: normal;
+        text-align: center;
+      }
+
+      .quiz-options,
+      .form-grid-2,
+      .modal-btns {
+        grid-template-columns: 1fr;
+      }
+
+      .srv-card {
+        padding: 16px;
+      }
+
+      .srv-card-top {
+        flex-direction: column;
+        gap: 6px;
+      }
+
+      .srv-price-box {
+        text-align: left;
+      }
+
+      .quiz-opt {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 3px;
+      }
+    }
+
+    @media (max-width: 400px) {
+      .nav-ig .ig-text {
+        display: none;
+      }
+
+      .nav-ig {
+        padding: 7px 9px;
+      }
+
+      .nav-bar {
+        gap: 10px;
+      }
+
+      .wordmark strong {
+        font-size: 1.04rem;
+      }
+
+      .nav-right .btn-sm {
+        padding: 8px 11px;
+        font-size: 0.82rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav-bar">
+      <a class="wordmark" href="#top">
+        <strong>Рем<span>100</span>сервис</strong>
+        <small>СТО Минск</small>
+      </a>
+
+      <nav class="nav-links" aria-label="Навигация">
+        <a href="#services">Услуги</a>
+        <a href="#quiz">Калькулятор</a>
+        <a href="#booking">Запись и контакты</a>
+      </nav>
+
+      <div class="nav-right">
+        <a class="nav-ig" href="https://www.instagram.com/rem100service/" target="_blank" rel="noopener" aria-label="Instagram @rem100service">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+            <circle cx="12" cy="12" r="4"></circle>
+            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
+          </svg>
+          <span class="ig-text">@rem100service</span>
+        </a>
+        <a class="nav-phone" href="tel:+375296507509">+375 29 650-75-09</a>
+        <a class="btn btn-accent btn-sm" href="#booking">Записаться</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-wrap">
+        <div>
+          <span class="hero-kicker">ул. Владислава Сырокомли, 7 · Минск</span>
+          <h1>Слесарный ремонт, ТО и развал-схождение в Минске</h1>
+          <p class="hero-lead">
+            Обслуживание ходовой, тормозов, выхлопной системы, замена масла, ГРМ и сцепления. Записаться можно по телефону, в Instagram или через короткий расчёт заявки.
+          </p>
+
+          <div class="hero-tags" aria-label="Основные направления">
+            <span>Подвеска и тормоза</span>
+            <span>Развал-схождение</span>
+            <span>Глушители</span>
+            <span>Масло, ГРМ, сцепление</span>
+          </div>
+
+          <div class="hero-actions">
+            <a class="btn btn-accent" href="#quiz">Подобрать услугу за 3 шага</a>
+            <a class="btn btn-light-outline" href="tel:+375296507509">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.77.62 2.61a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.47-1.19a2 2 0 0 1 2.11-.45c.84.29 1.71.5 2.61.62A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+              +375 29 650-75-09
+            </a>
+            <a class="btn btn-light-outline" href="https://www.instagram.com/rem100service/" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                <circle cx="12" cy="12" r="4"></circle>
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
+              </svg>
+              Instagram @rem100service
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Ключевая информация">
+          <div class="hc-row">
+            <span class="hc-label">Рейтинг Google</span>
+            <span class="hc-val hc-star">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="#d9a441" aria-hidden="true">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01L12 2z"></path>
+              </svg>
+              4.3 (152 отзыва)
+            </span>
+          </div>
+          <div class="hc-row">
+            <span class="hc-label">Адрес</span>
+            <span class="hc-val">
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=%D1%83%D0%BB.+%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D1%81%D0%BB%D0%B0%D0%B2%D0%B0+%D0%A1%D1%8B%D1%80%D0%BE%D0%BA%D0%BE%D0%BC%D0%BB%D0%B8+7+%D0%9C%D0%B8%D0%BD%D1%81%D0%BA" target="_blank" rel="noopener">
+                ул. В. Сырокомли, 7
+              </a>
+            </span>
+          </div>
+          <div class="hc-row">
+            <span class="hc-label">Телефон</span>
+            <span class="hc-val"><a href="tel:+375296507509">+375 29 650-75-09</a></span>
+          </div>
+          <div class="hc-row">
+            <span class="hc-label">Instagram</span>
+            <span class="hc-val"><a href="https://www.instagram.com/rem100service/" target="_blank" rel="noopener">@rem100service</a></span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Услуги СТО «Рем100сервис»</h2>
+            <p>Выберите нужную категорию, чтобы быстро найти работу и ориентировочную стоимость.</p>
+          </div>
+          <span class="note-pill">Ориентир, точная цена после осмотра</span>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="Фильтр услуг">
+          <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-filter="all">Все работы (7)</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-filter="chassis">Ходовая и тормоза</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-filter="engine">Двигатель и ТО</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-filter="other">Выхлоп и углы</button>
+        </div>
+
+        <div class="services-grid" id="servicesGrid">
+          <article class="srv-card" data-category="other">
+            <div class="srv-card-top">
+              <div>
+                <div class="srv-cat">Углы установки колёс</div>
+                <h3>Развал-схождение</h3>
+              </div>
+              <div class="srv-price-box">
+                <div class="srv-price">от 50 BYN</div>
+                <div class="srv-hint">ориентир после осмотра</div>
+              </div>
+            </div>
+            <p>Регулировка осей после ремонта подвески, замены рулевых наконечников или при неравномерном износе шин.</p>
+            <div class="srv-card-foot">
+              <span>Согласование до начала работ</span>
+              <button type="button" class="srv-action" data-select-service="Развал-схождение">Выбрать</button>
+            </div>
+          </article>
+
+          <article class="srv-card" data-category="chassis">
+            <div class="srv-card-top">
+              <div>
+                <div class="srv-cat">Ходовая часть</div>
+                <h3>Ремонт подвески</h3>
+              </div>
+              <div class="srv-price-box">
+                <div class="srv-price">от 40 BYN</div>
+                <div class="srv-hint">ориентир после осмотра</div>
+              </div>
+            </div>
+            <p>Диагностика стуков и люфтов, замена шаровых, сайлентблоков, рычагов, стоек стабилизатора и амортизаторов.</p>
+            <div class="srv-card-foot">
+              <span>Точный объём по осмотру на подъёмнике</span>
+              <button type="button" class="srv-action" data-select-service="Ремонт подвески">Выбрать</button>
+            </div>
+          </article>
+
+          <article class="srv-card" data-category="chassis">
+            <div class="srv-card-top">
+              <div>
+                <div class="srv-cat">Безопасность</div>
+                <h3>Ремонт тормозов</h3>
+              </div>
+              <div class="srv-price-box">
+                <div class="srv-price">от 45 BYN</div>
+                <div class="srv-hint">ориентир после осмотра</div>
+              </div>
+            </div>
+            <p>Замена колодок и тормозных дисков, обслуживание суппортов, проверка магистралей, ручника и замена жидкости.</p>
+            <div class="srv-card-foot">
+              <span>Осмотр состояния дисков и суппортов</span>
+              <button type="button" class="srv-action" data-select-service="Ремонт тормозов">Выбрать</button>
+            </div>
+          </article>
+
+          <article class="srv-card" data-category="other">
+            <div class="srv-card-top">
+              <div>
+                <div class="srv-cat">Выхлопная система</div>
+                <h3>Ремонт глушителей</h3>
+              </div>
+              <div class="srv-price-box">
+                <div class="srv-price">от 50 BYN</div>
+                <div class="srv-hint">ориентир после осмотра</div>
+              </div>
+            </div>
+            <p>Устранение прогаров и сечения, замена гофры, банок, прокладок и крепежа, сварочные работы по выхлопному тракту.</p>
+            <div class="srv-card-foot">
+              <span>Оценка состояния тракта на месте</span>
+              <button type="button" class="srv-action" data-select-service="Ремонт глушителей">Выбрать</button>
+            </div>
+          </article>
+
+          <article class="srv-card" data-category="engine">
+            <div class="srv-card-top">
+              <div>
+                <div class="srv-cat">Плановое ТО</div>
+                <h3>Замена масла</h3>
+              </div>
+              <div class="srv-price-box">
+                <div class="srv-price">от 35 BYN</div>
+                <div class="srv-hint">работа, ориентир</div>
+              </div>
+            </div>
+            <p>Замена моторного масла и масляного фильтра, проверка уровня технических жидкостей и базовый осмотр снизу.</p>
+            <div class="srv-card-foot">
+              <span>С расходниками или своими</span>
+              <button type="button" class="srv-action" data-select-service="Замена масла">Выбрать</button>
+            </div>
+          </article>
+
+          <article class="srv-card" data-category="engine">
+            <div class="srv-card-top">
+              <div>
+                <div class="srv-cat">Двигатель</div>
+                <h3>Замена ГРМ</h3>
+              </div>
+              <div class="srv-price-box">
+                <div class="srv-price">от 180 BYN</div>
+                <div class="srv-hint">ориентир после осмотра</div>
+              </div>
+            </div>
+            <p>Замена ремня или цепи ГРМ, роликов и водяного насоса с проверкой меток и состояния приводного ремня.</p>
+            <div class="srv-card-foot">
+              <span>Зависит от мотора и компоновки</span>
+              <button type="button" class="srv-action" data-select-service="Замена ГРМ">Выбрать</button>
+            </div>
+          </article>
+
+          <article class="srv-card" data-category="engine">
+            <div class="srv-card-top">
+              <div>
+                <div class="srv-cat">Трансмиссия</div>
+                <h3>Замена сцепления</h3>
+              </div>
+              <div class="srv-price-box">
+                <div class="srv-price">от 260 BYN</div>
+                <div class="srv-hint">ориентир после осмотра</div>
+              </div>
+            </div>
+            <p>Снятие КПП, замена комплекта сцепления и выжимного подшипника, осмотр маховика и сальников.</p>
+            <div class="srv-card-foot">
+              <span>Точный расчёт по марке и приводу</span>
+              <button type="button" class="srv-action" data-select-service="Замена сцепления">Выбрать</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="quiz">
+      <div class="container">
+        <div class="quiz-layout">
+          <div class="quiz-aside">
+            <div>
+              <h2>Расчёт заявки за 3 шага</h2>
+              <p>Отметьте нужную работу и удобное время. После запуска сайта заявка сразу уйдёт мастеру.</p>
+              <ul class="tracker-list" id="quizTracker"></ul>
+            </div>
+            <div class="quiz-aside-foot">
+              Срочно? Позвоните: <a href="tel:+375296507509">+375 29 650-75-09</a><br />
+              Или напишите в Instagram: <a href="https://www.instagram.com/rem100service/" target="_blank" rel="noopener">@rem100service</a>
+            </div>
+          </div>
+          <div class="quiz-main" id="quizMain" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="booking">
+      <div class="container booking-section-grid">
+        <div class="contact-card">
+          <h2>Контакты и запись</h2>
+          <p class="card-sub">Приезжайте по адресу или свяжитесь удобным способом.</p>
+
+          <div class="contact-list">
+            <div>
+              <div class="contact-item-label">Адрес СТО</div>
+              <div class="contact-item-value">
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=%D1%83%D0%BB.+%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D1%81%D0%BB%D0%B0%D0%B2%D0%B0+%D0%A1%D1%8B%D1%80%D0%BE%D0%BA%D0%BE%D0%BC%D0%BB%D0%B8+7+%D0%9C%D0%B8%D0%BD%D1%81%D0%BA" target="_blank" rel="noopener">
+                  ул. Владислава Сырокомли, 7, Минск
+                </a>
+              </div>
+            </div>
+            <div>
+              <div class="contact-item-label">Телефон</div>
+              <div class="contact-item-value">
+                <a href="tel:+375296507509">+375 29 650-75-09</a>
+              </div>
+            </div>
+            <div>
+              <div class="contact-item-label">Instagram</div>
+              <div class="contact-item-value">
+                <a href="https://www.instagram.com/rem100service/" target="_blank" rel="noopener">@rem100service</a>
+              </div>
+            </div>
+            <div>
+              <div class="contact-item-label">Оценка на Google Картах</div>
+              <div class="contact-item-value">4.3 из 5 (152 отзыва)</div>
+            </div>
+          </div>
+
+          <div class="contact-buttons">
+            <a class="btn btn-accent btn-block" href="tel:+375296507509">Позвонить +375 29 650-75-09</a>
+            <a class="btn btn-outline btn-block" href="https://www.instagram.com/rem100service/" target="_blank" rel="noopener">Открыть Instagram @rem100service</a>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <h2>Быстрая заявка на ремонт</h2>
+          <p class="card-sub">Опишите задачу, и мы сориентируем по стоимости и свободному времени.</p>
+
+          <form id="quickForm" novalidate>
+            <div class="form-grid-2">
+              <div class="field">
+                <label for="qName">Имя</label>
+                <input id="qName" name="name" type="text" autocomplete="name" maxlength="80" placeholder="Как к вам обращаться" required />
+              </div>
+              <div class="field">
+                <label for="qPhone">Телефон</label>
+                <input id="qPhone" name="phone" type="tel" autocomplete="tel" maxlength="30" placeholder="+375 __ ___-__-__" required />
+              </div>
+            </div>
+            <div class="field">
+              <label for="qService">Вид работ</label>
+              <select id="qService" name="service">
+                <option value="Развал-схождение">Развал-схождение</option>
+                <option value="Ремонт подвески">Ремонт подвески</option>
+                <option value="Ремонт тормозов">Ремонт тормозов</option>
+                <option value="Ремонт глушителей">Ремонт глушителей</option>
+                <option value="Замена масла">Замена масла</option>
+                <option value="Замена ГРМ">Замена ГРМ</option>
+                <option value="Замена сцепления">Замена сцепления</option>
+                <option value="Нужен осмотр">Нужен осмотр / другое</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="qNote">Марка авто и комментарий</label>
+              <textarea id="qNote" name="comment" maxlength="600" placeholder="Например: VW Passat B7, стук в передней подвеске"></textarea>
+            </div>
+            <button type="submit" class="btn btn-accent btn-block">Показать предпросмотр заявки</button>
+            <p class="form-legal">Отправляя форму, вы соглашаетесь на обработку контактов для обратной связи по заявке (политика оператора размещается при запуске).</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>СТО «Рем100сервис» · ул. Владислава Сырокомли, 7, Минск</div>
+      <div class="footer-links">
+        <a href="tel:+375296507509">+375 29 650-75-09</a>
+        <a href="https://www.instagram.com/rem100service/" target="_blank" rel="noopener">@rem100service</a>
+      </div>
+      <div style="width: 100%; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 10px; font-size: 0.79rem; color: #9c9790;">
+        Концепт-превью страницы. Контакты и список услуг взяты из открытых данных Google Карт; ориентиры по ценам уточняются при осмотре.
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="previewModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <span class="modal-tag">Предпросмотр заявки</span>
+      <h3 id="modalTitle">Данные заявки готовы</h3>
+      <p class="modal-desc">Предпросмотр: после запуска заявки приходят напрямую мастеру. Для записи сейчас позвоните или напишите в Instagram.</p>
+      <pre class="modal-pre" id="modalPre"></pre>
+      <div class="modal-btns">
+        <a class="btn btn-accent btn-sm" href="tel:+375296507509">Позвонить</a>
+        <a class="btn btn-outline btn-sm" href="https://www.instagram.com/rem100service/" target="_blank" rel="noopener">Instagram @rem100service</a>
+      </div>
+      <div class="modal-close-row">
+        <button type="button" class="btn btn-outline btn-sm btn-block" id="modalCloseBtn">Закрыть окно</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const PRICES = {
+        "Развал-схождение": "от 50 BYN",
+        "Ремонт подвески": "от 40 BYN",
+        "Ремонт тормозов": "от 45 BYN",
+        "Ремонт глушителей": "от 50 BYN",
+        "Замена масла": "от 35 BYN",
+        "Замена ГРМ": "от 180 BYN",
+        "Замена сцепления": "от 260 BYN"
+      };
+
+      const QUIZ_STEPS = [
+        {
+          shortTitle: "Услуга",
+          question: "Какие работы планируются?",
+          options: [
+            { label: "Ремонт подвески", price: "от 40 BYN" },
+            { label: "Ремонт тормозов", price: "от 45 BYN" },
+            { label: "Развал-схождение", price: "от 50 BYN" },
+            { label: "Ремонт глушителей", price: "от 50 BYN" },
+            { label: "Замена масла", price: "от 35 BYN" },
+            { label: "Замена ГРМ", price: "от 180 BYN" },
+            { label: "Замена сцепления", price: "от 260 BYN" },
+            { label: "Нужна диагностика / осмотр", price: "" }
+          ]
+        },
+        {
+          shortTitle: "Автомобиль",
+          question: "Тип автомобиля?",
+          options: [
+            { label: "Легковой", price: "" },
+            { label: "Кроссовер / внедорожник", price: "" },
+            { label: "Микроавтобус / бус", price: "" },
+            { label: "Уточню по телефону", price: "" }
+          ]
+        },
+        {
+          shortTitle: "Срок визита",
+          question: "Когда удобно заехать на СТО?",
+          options: [
+            { label: "В ближайшие 1-2 дня", price: "" },
+            { label: "На этой неделе", price: "" },
+            { label: "На следующей неделе", price: "" },
+            { label: "Нужен только ориентир цены", price: "" }
+          ]
+        }
+      ];
+
+      // Filter tabs for services
+      const tabButtons = document.querySelectorAll(".tab-btn");
+      const serviceCards = document.querySelectorAll(".srv-card");
+      tabButtons.forEach(function (tab) {
+        tab.addEventListener("click", function () {
+          const filter = tab.getAttribute("data-filter");
+          tabButtons.forEach(function (t) {
+            const active = t === tab;
+            t.classList.toggle("active", active);
+            t.setAttribute("aria-selected", active ? "true" : "false");
+          });
+          serviceCards.forEach(function (card) {
+            const cat = card.getAttribute("data-category");
+            card.classList.toggle("hidden", filter !== "all" && cat !== filter);
+          });
+        });
+      });
+
+      // Pick service from card into quick booking form
+      document.querySelectorAll("[data-select-service]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const srv = btn.getAttribute("data-select-service");
+          const sel = document.getElementById("qService");
+          if (sel && srv) {
+            sel.value = srv;
+          }
+          const form = document.getElementById("quickForm");
+          if (form) {
+            form.scrollIntoView({ behavior: "smooth", block: "center" });
+            setTimeout(function () {
+              const nameInp = document.getElementById("qName");
+              if (nameInp) nameInp.focus();
+            }, 350);
+          }
+        });
+      });
+
+      // Preview modal
+      const modal = document.getElementById("previewModal");
+      const modalPre = document.getElementById("modalPre");
+      const modalCloseBtn = document.getElementById("modalCloseBtn");
+      let prevFocus = null;
+
+      function openModal(lines) {
+        prevFocus = document.activeElement;
+        modalPre.textContent = lines.join("\n");
+        modal.classList.add("open");
+        modalCloseBtn.focus();
+      }
+
+      function closeModal() {
+        modal.classList.remove("open");
+        if (prevFocus && typeof prevFocus.focus === "function") {
+          prevFocus.focus();
+        }
+      }
+
+      modalCloseBtn.addEventListener("click", closeModal);
+      modal.addEventListener("click", function (e) {
+        if (e.target === modal) closeModal();
+      });
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && modal.classList.contains("open")) {
+          closeModal();
+        }
+      });
+
+      const LIMITS = { name: 80, phone: 30, comment: 600, service: 80 };
+      const PHONE_ALLOWED_RE = /^[+0-9 ()-]+$/;
+
+      function bindValidityReset(input) {
+        if (!input) return;
+        input.addEventListener("input", function () {
+          input.setCustomValidity("");
+        });
+      }
+
+      function validateLeadForm(form, nameInput, phoneInput, commentInput) {
+        const nameVal = String(nameInput.value || "").trim().slice(0, LIMITS.name);
+        const phoneVal = String(phoneInput.value || "").trim().slice(0, LIMITS.phone);
+        const commentVal = commentInput
+          ? String(commentInput.value || "").trim().slice(0, LIMITS.comment)
+          : "";
+
+        nameInput.setCustomValidity("");
+        phoneInput.setCustomValidity("");
+
+        if (nameVal.replace(/\s+/g, "").length < 2) {
+          nameInput.setCustomValidity("Введите имя (минимум 2 символа).");
+        }
+
+        const digitCount = (phoneVal.match(/\d/g) || []).length;
+        if (!phoneVal || !PHONE_ALLOWED_RE.test(phoneVal) || digitCount < 9) {
+          phoneInput.setCustomValidity("Введите корректный телефон: только цифры, +, пробелы, скобки и дефис (минимум 9 цифр).");
+        }
+
+        if (!form.reportValidity()) {
+          return null;
+        }
+
+        return { name: nameVal, phone: phoneVal, comment: commentVal };
+      }
+
+      // Quick booking form
+      const quickForm = document.getElementById("quickForm");
+      const qName = document.getElementById("qName");
+      const qPhone = document.getElementById("qPhone");
+      const qNote = document.getElementById("qNote");
+      bindValidityReset(qName);
+      bindValidityReset(qPhone);
+
+      quickForm.addEventListener("submit", function (e) {
+        e.preventDefault();
+        const data = validateLeadForm(quickForm, qName, qPhone, qNote);
+        if (!data) return;
+
+        const fd = new FormData(quickForm);
+        openModal([
+          "Сервис: СТО Рем100сервис (ул. В. Сырокомли, 7)",
+          "Источник: Быстрая заявка",
+          "Вид работ: " + String(fd.get("service") || "").trim().slice(0, LIMITS.service),
+          "Имя: " + data.name,
+          "Телефон: " + data.phone,
+          "Авто / комментарий: " + (data.comment || "не указано")
+        ]);
+        quickForm.reset();
+      });
+
+      // 3-step quiz
+      const quizTracker = document.getElementById("quizTracker");
+      const quizMain = document.getElementById("quizMain");
+      let stepIdx = 0;
+      const picks = [];
+
+      function renderTracker() {
+        quizTracker.innerHTML = "";
+        QUIZ_STEPS.forEach(function (step, idx) {
+          const li = document.createElement("li");
+          li.className = "tracker-item";
+          if (idx === stepIdx) li.classList.add("active");
+          else if (idx < stepIdx) li.classList.add("done");
+
+          const dot = document.createElement("span");
+          dot.className = "tracker-dot";
+          dot.textContent = String(idx + 1);
+
+          const text = document.createElement("div");
+          text.textContent = step.shortTitle;
+          if (picks[idx]) {
+            const val = document.createElement("span");
+            val.className = "tracker-val";
+            val.textContent = picks[idx];
+            text.appendChild(val);
+          }
+
+          li.append(dot, text);
+          quizTracker.appendChild(li);
+        });
+      }
+
+      function renderQuiz() {
+        renderTracker();
+        quizMain.innerHTML = "";
+
+        if (stepIdx < QUIZ_STEPS.length) {
+          const step = QUIZ_STEPS[stepIdx];
+
+          const lbl = document.createElement("div");
+          lbl.className = "quiz-step-label";
+          lbl.textContent = "Шаг " + (stepIdx + 1) + " из " + QUIZ_STEPS.length;
+          quizMain.appendChild(lbl);
+
+          const q = document.createElement("div");
+          q.className = "quiz-question";
+          q.textContent = step.question;
+          quizMain.appendChild(q);
+
+          const opts = document.createElement("div");
+          opts.className = "quiz-options";
+          step.options.forEach(function (opt) {
+            const btn = document.createElement("button");
+            btn.type = "button";
+            btn.className = "quiz-opt" + (picks[stepIdx] === opt.label ? " selected" : "");
+
+            const title = document.createElement("span");
+            title.textContent = opt.label;
+            btn.appendChild(title);
+
+            if (opt.price) {
+              const p = document.createElement("span");
+              p.className = "quiz-opt-price";
+              p.textContent = opt.price;
+              btn.appendChild(p);
+            }
+
+            btn.addEventListener("click", function () {
+              picks[stepIdx] = opt.label;
+              stepIdx += 1;
+              renderQuiz();
+            });
+            opts.appendChild(btn);
+          });
+          quizMain.appendChild(opts);
+
+          const nav = document.createElement("div");
+          nav.className = "quiz-nav";
+          if (stepIdx > 0) {
+            const back = document.createElement("button");
+            back.type = "button";
+            back.className = "btn btn-outline btn-sm";
+            back.textContent = "Назад";
+            back.addEventListener("click", function () {
+              stepIdx -= 1;
+              renderQuiz();
+            });
+            nav.appendChild(back);
+          } else {
+            const note = document.createElement("span");
+            note.style.fontSize = "0.84rem";
+            note.style.color = "var(--ink-muted)";
+            note.textContent = "Ориентир по цене уточняется после осмотра автомобиля.";
+            nav.appendChild(note);
+          }
+          quizMain.appendChild(nav);
+          return;
+        }
+
+        const priceHint = PRICES[picks[0]] || "после осмотра";
+
+        const lbl = document.createElement("div");
+        lbl.className = "quiz-step-label";
+        lbl.textContent = "Финальный шаг";
+        quizMain.appendChild(lbl);
+
+        const q = document.createElement("div");
+        q.className = "quiz-question";
+        q.textContent = "Оставьте контакт для подтверждения расчёта";
+        quizMain.appendChild(q);
+
+        const summary = document.createElement("p");
+        summary.style.fontSize = "0.9rem";
+        summary.style.color = "var(--ink-soft)";
+        summary.style.marginBottom = "16px";
+        summary.textContent = picks.join(" · ") + ". Ориентир: " + priceHint + " (точная цена после осмотра).";
+        quizMain.appendChild(summary);
+
+        const form = document.createElement("form");
+        form.noValidate = true;
+
+        const grid = document.createElement("div");
+        grid.className = "form-grid-2";
+
+        const fName = document.createElement("div");
+        fName.className = "field";
+        const lName = document.createElement("label");
+        lName.setAttribute("for", "qzName");
+        lName.textContent = "Имя";
+        const iName = document.createElement("input");
+        iName.id = "qzName";
+        iName.name = "name";
+        iName.type = "text";
+        iName.required = true;
+        iName.maxLength = LIMITS.name;
+        iName.autocomplete = "name";
+        iName.placeholder = "Ваше имя";
+        bindValidityReset(iName);
+        fName.append(lName, iName);
+
+        const fPhone = document.createElement("div");
+        fPhone.className = "field";
+        const lPhone = document.createElement("label");
+        lPhone.setAttribute("for", "qzPhone");
+        lPhone.textContent = "Телефон";
+        const iPhone = document.createElement("input");
+        iPhone.id = "qzPhone";
+        iPhone.name = "phone";
+        iPhone.type = "tel";
+        iPhone.required = true;
+        iPhone.maxLength = LIMITS.phone;
+        iPhone.autocomplete = "tel";
+        iPhone.placeholder = "+375 __ ___-__-__";
+        bindValidityReset(iPhone);
+        fPhone.append(lPhone, iPhone);
+
+        grid.append(fName, fPhone);
+        form.appendChild(grid);
+
+        const nav = document.createElement("div");
+        nav.className = "quiz-nav";
+
+        const back = document.createElement("button");
+        back.type = "button";
+        back.className = "btn btn-outline btn-sm";
+        back.textContent = "Начать заново";
+        back.addEventListener("click", function () {
+          stepIdx = 0;
+          picks.length = 0;
+          renderQuiz();
+        });
+
+        const submit = document.createElement("button");
+        submit.type = "submit";
+        submit.className = "btn btn-accent";
+        submit.textContent = "Показать предпросмотр заявки";
+
+        nav.append(back, submit);
+        form.appendChild(nav);
+
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+          const data = validateLeadForm(form, iName, iPhone, null);
+          if (!data) return;
+
+          openModal([
+            "Сервис: СТО Рем100сервис (ул. В. Сырокомли, 7)",
+            "Источник: Калькулятор (3 шага)",
+            "Услуга: " + String(picks[0] || "-").slice(0, LIMITS.service),
+            "Автомобиль: " + String(picks[1] || "-").slice(0, LIMITS.service),
+            "Когда удобно: " + String(picks[2] || "-").slice(0, LIMITS.service),
+            "Ориентир: " + priceHint + " (точная цена после осмотра)",
+            "Имя: " + data.name,
+            "Телефон: " + data.phone
+          ]);
+          stepIdx = 0;
+          picks.length = 0;
+          renderQuiz();
+        });
+
+        quizMain.appendChild(form);
+      }
+
+      renderQuiz();
+    })();
+  </script>
+</body>
+</html>

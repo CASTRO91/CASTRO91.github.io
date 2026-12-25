@@ -1,0 +1,1603 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Автосервис Карлайф - развал-схождение, диагностика и автоэлектрик в Минске</title>
+  <meta name="description" content="Автосервис Карлайф в Минске, ул. Скрыганова, 39/10. Развал-схождение, регулировка фар, компьютерная диагностика, автоэлектрик. Телефон: +375 29 150-50-03." />
+  <meta property="og:title" content="Автосервис Карлайф - развал-схождение, диагностика и автоэлектрик в Минске" />
+  <meta property="og:description" content="Минск, ул. Скрыганова, 39/10. Развал-схождение, регулировка фар, компьютерная диагностика и автоэлектрик. Предварительный расчёт и запись по телефону +375 29 150-50-03." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231d426b'/%3E%3Ctext x='16' y='21' font-family='Arial,sans-serif' font-size='13' font-weight='700' text-anchor='middle' fill='%23ffffff'%3E%D0%9A%D0%9B%3C/text%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --bg: #f4f5f7;
+      --surface: #ffffff;
+      --surface-alt: #f9fafb;
+      --ink: #1b2026;
+      --ink-soft: #4c5561;
+      --ink-muted: #697380;
+      --line: #d8dee6;
+      --line-strong: #c0cad6;
+      --accent: #1d426b;
+      --accent-hover: #153151;
+      --accent-soft: #edf2f7;
+      --accent-border: #b8c9dc;
+      --radius: 6px;
+      --container: 1120px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+      overflow-x: hidden;
+    }
+
+    body {
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+      font-size: 16px;
+      overflow-x: hidden;
+    }
+
+    img, svg {
+      display: block;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top utility strip */
+    .topbar {
+      background: var(--ink);
+      color: #dde3ea;
+      font-size: 0.84rem;
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 8px 0;
+      flex-wrap: wrap;
+    }
+
+    .topbar-meta {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .meta-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: #dde3ea;
+      text-decoration: none;
+    }
+
+    .meta-item svg {
+      width: 15px;
+      height: 15px;
+      flex-shrink: 0;
+      color: #9cb4cf;
+    }
+
+    .meta-item:hover {
+      color: #ffffff;
+    }
+
+    .rating-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-variant-numeric: tabular-nums;
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    .rating-chip span {
+      color: #c5ced8;
+      font-weight: 400;
+    }
+
+    /* Header */
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--line);
+      position: sticky;
+      top: 0;
+      z-index: 30;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 68px;
+      padding: 10px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      min-width: 0;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 4px;
+      background: var(--accent);
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 0.9rem;
+      letter-spacing: 0.04em;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+
+    .brand-name {
+      font-weight: 700;
+      font-size: 1.08rem;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+    }
+
+    .brand-sub {
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+    }
+
+    .header-nav {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--ink-soft);
+    }
+
+    .header-nav a {
+      text-decoration: none;
+    }
+
+    .header-nav a:hover {
+      color: var(--accent);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-shrink: 0;
+    }
+
+    .header-phone {
+      font-weight: 700;
+      font-size: 0.98rem;
+      text-decoration: none;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .header-phone:hover {
+      color: var(--accent);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: var(--radius);
+      border: 1px solid transparent;
+      font-family: inherit;
+      font-size: 0.94rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+      line-height: 1.25;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+    }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--line-strong);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .btn-sm {
+      padding: 8px 14px;
+      font-size: 0.87rem;
+    }
+
+    .btn-block {
+      width: 100%;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 40px 0 44px;
+      background: var(--surface);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+      gap: 36px;
+      align-items: start;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-size: clamp(1.75rem, 3.6vw, 2.45rem);
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin-bottom: 14px;
+      font-weight: 700;
+    }
+
+    .hero-lead {
+      font-size: 1.02rem;
+      color: var(--ink-soft);
+      max-width: 54ch;
+      margin-bottom: 24px;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 28px;
+    }
+
+    .spec-strip {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--surface-alt);
+      overflow: hidden;
+    }
+
+    .spec-cell {
+      padding: 14px 16px;
+      border-right: 1px solid var(--line);
+    }
+
+    .spec-cell:last-child {
+      border-right: none;
+    }
+
+    .spec-val {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+      margin-bottom: 2px;
+    }
+
+    .spec-lbl {
+      font-size: 0.81rem;
+      color: var(--ink-muted);
+      line-height: 1.3;
+    }
+
+    /* Quick form box */
+    .booking-box {
+      background: var(--surface-alt);
+      border: 1px solid var(--line-strong);
+      border-top: 3px solid var(--accent);
+      border-radius: var(--radius);
+      padding: 22px;
+    }
+
+    .booking-box h2 {
+      font-size: 1.18rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .booking-box .box-note {
+      font-size: 0.88rem;
+      color: var(--ink-soft);
+      margin-bottom: 16px;
+    }
+
+    .field {
+      margin-bottom: 12px;
+    }
+
+    .field label {
+      display: block;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 5px;
+    }
+
+    input[type="text"],
+    input[type="tel"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid var(--line-strong);
+      border-radius: 4px;
+      background: var(--surface);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 0.95rem;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 68px;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 2px rgba(29, 66, 107, 0.14);
+    }
+
+    .form-legal {
+      margin-top: 10px;
+      font-size: 0.77rem;
+      color: var(--ink-muted);
+      line-height: 1.38;
+    }
+
+    /* Sections */
+    .section {
+      padding: 48px 0;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 22px;
+      flex-wrap: wrap;
+    }
+
+    .section-head h2 {
+      font-size: clamp(1.38rem, 2.6vw, 1.75rem);
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+
+    .section-sub {
+      font-size: 0.94rem;
+      color: var(--ink-soft);
+      max-width: 60ch;
+    }
+
+    .price-disclaimer {
+      font-size: 0.85rem;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      padding: 6px 12px;
+      border-radius: 4px;
+      font-weight: 500;
+    }
+
+    /* Price list */
+    .price-sheet {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    .price-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 1.35fr) auto auto;
+      gap: 16px;
+      align-items: center;
+      padding: 18px 20px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .price-row:last-child {
+      border-bottom: none;
+    }
+
+    .price-row:hover {
+      background: #fafbfd;
+    }
+
+    .srv-title {
+      font-size: 1.04rem;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 2px;
+    }
+
+    .srv-tag {
+      font-size: 0.81rem;
+      color: var(--ink-muted);
+    }
+
+    .srv-desc {
+      font-size: 0.9rem;
+      color: var(--ink-soft);
+      line-height: 1.42;
+    }
+
+    .srv-price-wrap {
+      text-align: right;
+      min-width: 148px;
+    }
+
+    .srv-price {
+      font-size: 1.06rem;
+      font-weight: 700;
+      color: var(--accent);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .srv-note {
+      font-size: 0.77rem;
+      color: var(--ink-muted);
+      line-height: 1.25;
+      margin-top: 2px;
+    }
+
+    .price-foot {
+      padding: 13px 20px;
+      background: var(--surface-alt);
+      border-top: 1px solid var(--line);
+      font-size: 0.85rem;
+      color: var(--ink-soft);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    /* Quiz section */
+    .quiz-section {
+      padding: 0 0 48px;
+    }
+
+    .quiz-card {
+      background: var(--surface);
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius);
+      padding: 26px;
+    }
+
+    .quiz-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+
+    .quiz-top h2 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .quiz-counter {
+      font-size: 0.87rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .progress-track {
+      height: 5px;
+      background: #e4e9ef;
+      border-radius: 3px;
+      overflow: hidden;
+      margin-bottom: 22px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 25%;
+      background: var(--accent);
+      transition: width 0.22s ease;
+    }
+
+    .quiz-question {
+      font-size: 1.08rem;
+      font-weight: 600;
+      margin-bottom: 14px;
+      color: var(--ink);
+    }
+
+    .quiz-options {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .quiz-opt {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 13px 15px;
+      border: 1px solid var(--line-strong);
+      border-radius: 4px;
+      background: var(--surface);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 0.94rem;
+      font-weight: 500;
+      text-align: left;
+      cursor: pointer;
+      transition: border-color 0.14s ease, background-color 0.14s ease;
+    }
+
+    .quiz-opt:hover {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .quiz-opt.selected {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .quiz-opt-sub {
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+      font-weight: 400;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .quiz-summary {
+      background: var(--surface-alt);
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--accent);
+      padding: 12px 14px;
+      border-radius: 4px;
+      font-size: 0.9rem;
+      color: var(--ink-soft);
+      margin-bottom: 16px;
+    }
+
+    .quiz-summary strong {
+      color: var(--ink);
+    }
+
+    .quiz-contact-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .quiz-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn-link-muted {
+      background: transparent;
+      border: none;
+      color: var(--ink-muted);
+      font-family: inherit;
+      font-size: 0.88rem;
+      cursor: pointer;
+      padding: 6px 0;
+      text-decoration: underline;
+    }
+
+    .btn-link-muted:hover {
+      color: var(--ink);
+    }
+
+    /* Info / Contact band */
+    .info-section {
+      padding: 0 0 52px;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: 20px;
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+
+    .panel h2 {
+      font-size: 1.24rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .step-list {
+      list-style: none;
+      display: grid;
+      gap: 14px;
+    }
+
+    .step-list li {
+      display: grid;
+      grid-template-columns: 28px minmax(0, 1fr);
+      gap: 12px;
+      align-items: start;
+    }
+
+    .step-num {
+      width: 28px;
+      height: 28px;
+      border-radius: 4px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 0.86rem;
+      display: grid;
+      place-items: center;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .step-list strong {
+      display: block;
+      font-size: 0.96rem;
+      margin-bottom: 2px;
+    }
+
+    .step-list span {
+      font-size: 0.89rem;
+      color: var(--ink-soft);
+    }
+
+    .contact-dl {
+      display: grid;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+
+    .contact-dl dt {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-muted);
+      margin-bottom: 2px;
+    }
+
+    .contact-dl dd {
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .contact-dl dd a {
+      text-decoration: none;
+    }
+
+    .contact-dl dd a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--surface);
+      border-top: 1px solid var(--line);
+      padding: 20px 0;
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(27, 32, 38, 0.58);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      overflow-y: auto;
+      z-index: 60;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-dialog {
+      width: 100%;
+      max-width: 480px;
+      max-height: calc(100dvh - 32px);
+      overflow-y: auto;
+      background: var(--surface);
+      border: 1px solid var(--line-strong);
+      border-top: 3px solid var(--accent);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.2);
+    }
+
+    .modal-badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      padding: 3px 8px;
+      border-radius: 3px;
+      margin-bottom: 10px;
+    }
+
+    .modal-dialog h3 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: var(--ink);
+    }
+
+    .modal-desc {
+      font-size: 0.9rem;
+      color: var(--ink-soft);
+      margin-bottom: 14px;
+    }
+
+    .modal-data {
+      background: var(--surface-alt);
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      padding: 12px 14px;
+      font-size: 0.88rem;
+      color: var(--ink);
+      white-space: pre-wrap;
+      font-family: inherit;
+      line-height: 1.48;
+      margin-bottom: 16px;
+      max-height: 45vh;
+      overflow-y: auto;
+      overflow-wrap: anywhere;
+    }
+
+    .modal-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    /* Responsive */
+    @media (max-width: 920px) {
+      .header-nav {
+        display: none;
+      }
+
+      .hero-grid,
+      .info-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+
+      .price-row {
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: 10px 14px;
+      }
+
+      .srv-desc {
+        grid-column: 1 / -1;
+      }
+
+      .price-row .btn {
+        grid-column: 1 / -1;
+        width: 100%;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding: 0 14px;
+      }
+
+      .topbar-inner {
+        font-size: 0.78rem;
+        gap: 6px 12px;
+      }
+
+      .topbar-meta {
+        gap: 10px;
+      }
+
+      .header-inner {
+        min-height: 60px;
+        gap: 10px;
+      }
+
+      .header-phone {
+        display: none;
+      }
+
+      .hero {
+        padding: 26px 0 28px;
+      }
+
+      .spec-strip {
+        grid-template-columns: 1fr;
+      }
+
+      .spec-cell {
+        border-right: none;
+        border-bottom: 1px solid var(--line);
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 12px;
+        padding: 11px 14px;
+      }
+
+      .spec-cell:last-child {
+        border-bottom: none;
+      }
+
+      .spec-lbl {
+        text-align: right;
+      }
+
+      .booking-box,
+      .quiz-card,
+      .panel,
+      .modal-dialog {
+        padding: 18px 16px;
+      }
+
+      .modal-actions .btn,
+      .hero-cta-row .btn {
+        white-space: normal;
+        text-align: center;
+      }
+
+      .section {
+        padding: 34px 0;
+      }
+
+      .quiz-section,
+      .info-section {
+        padding-bottom: 34px;
+      }
+
+      .price-row {
+        grid-template-columns: 1fr;
+        padding: 16px;
+        gap: 8px;
+      }
+
+      .srv-price-wrap {
+        text-align: left;
+        min-width: 0;
+        padding-top: 2px;
+      }
+
+      .quiz-options,
+      .quiz-contact-grid,
+      .modal-actions {
+        grid-template-columns: 1fr;
+      }
+
+      .quiz-opt {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+      }
+
+      .hero-cta-row .btn {
+        width: 100%;
+      }
+
+      .brand-sub {
+        display: none;
+      }
+    }
+
+    @media (max-width: 390px) {
+      .brand-name {
+        font-size: 0.98rem;
+      }
+
+      .brand-mark {
+        width: 30px;
+        height: 30px;
+        font-size: 0.82rem;
+      }
+
+      .header-actions .btn {
+        padding: 8px 11px;
+        font-size: 0.82rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-meta">
+        <a class="meta-item" href="https://www.google.com/maps/search/?api=1&amp;query=%D1%83%D0%BB.+%D0%A1%D0%BA%D1%80%D1%8B%D0%B3%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0+39%2F10+%D0%9C%D0%B8%D0%BD%D1%81%D0%BA" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 1 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          <span>ул. Скрыганова, 39/10, Минск</span>
+        </a>
+        <span class="rating-chip">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="#d9a441" aria-hidden="true">
+            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01L12 2z"></path>
+          </svg>
+          4.0 <span>(310 отзывов в Google)</span>
+        </span>
+      </div>
+      <a class="meta-item" href="tel:+375291505003">+375 29 150-50-03</a>
+    </div>
+  </div>
+
+  <header>
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">КЛ</span>
+        <span class="brand-text">
+          <span class="brand-name">Карлайф</span>
+          <span class="brand-sub">Автосервис в Минске</span>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="Разделы сайта">
+        <a href="#services">Цены и услуги</a>
+        <a href="#quiz">Расчёт заявки</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+375291505003">+375 29 150-50-03</a>
+        <a class="btn btn-primary btn-sm" href="#quiz">Рассчитать цену</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Минск · ул. Скрыганова, 39/10</span>
+          <h1>Развал-схождение, регулировка фар, диагностика и автоэлектрик</h1>
+          <p class="hero-lead">
+            Запись в автосервис «Карлайф» по телефону или через короткую заявку. Предварительный ориентир по стоимости называем заранее, точную цену фиксируем после осмотра автомобиля.
+          </p>
+
+          <div class="hero-cta-row">
+            <a class="btn btn-primary" href="#quiz">Рассчитать за 3 шага</a>
+            <a class="btn btn-secondary" href="tel:+375291505003">Позвонить: +375 29 150-50-03</a>
+          </div>
+
+          <div class="spec-strip">
+            <div class="spec-cell">
+              <div class="spec-val">4.0 / 5</div>
+              <div class="spec-lbl">Рейтинг на Google Картах</div>
+            </div>
+            <div class="spec-cell">
+              <div class="spec-val">310 отзывов</div>
+              <div class="spec-lbl">Реальные оценки водителей</div>
+            </div>
+            <div class="spec-cell">
+              <div class="spec-val">4 направления</div>
+              <div class="spec-lbl">Геометрия, свет, ЭБУ, электрика</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="booking-box" aria-labelledby="quickFormTitle">
+          <h2 id="quickFormTitle">Быстрая запись на осмотр</h2>
+          <p class="box-note">Оставьте контакты и марку авто. Мастер перезвонит и согласует время.</p>
+
+          <form id="quickForm" novalidate>
+            <div class="field">
+              <label for="qfService">Услуга</label>
+              <select id="qfService" name="service">
+                <option value="Развал-схождение">Развал-схождение</option>
+                <option value="Регулировка фар">Регулировка фар</option>
+                <option value="Компьютерная диагностика">Компьютерная диагностика</option>
+                <option value="Автоэлектрик">Автоэлектрик</option>
+                <option value="Нужен осмотр / не уверен">Нужен осмотр / не уверен</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="qfName">Ваше имя</label>
+              <input id="qfName" name="name" type="text" autocomplete="name" maxlength="80" placeholder="Например, Андрей" required />
+            </div>
+            <div class="field">
+              <label for="qfPhone">Телефон</label>
+              <input id="qfPhone" name="phone" type="tel" autocomplete="tel" maxlength="30" placeholder="+375 __ ___-__-__" required />
+            </div>
+            <div class="field">
+              <label for="qfCar">Автомобиль и краткий вопрос</label>
+              <textarea id="qfCar" name="comment" maxlength="600" placeholder="Марка, модель, год или описание проблемы"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Показать предпросмотр заявки</button>
+            <p class="form-legal">Нажимая кнопку, вы соглашаетесь на обработку указанных данных для связи по заявке (политика оператора публикуется при запуске сайта).</p>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Основные услуги и ориентиры по ценам</h2>
+            <p class="section-sub">Собрали базовые направления работ, с которыми чаще всего приезжают в «Карлайф».</p>
+          </div>
+          <span class="price-disclaimer">Цены - ориентир, точная цена после осмотра</span>
+        </div>
+
+        <div class="price-sheet">
+          <div class="price-row">
+            <div>
+              <div class="srv-title">Развал-схождение</div>
+              <div class="srv-tag">Проверка и регулировка углов колёс</div>
+            </div>
+            <div class="srv-desc">Проверка геометрии осей, регулировка после замены элементов подвески или сезонной смены резины, контроль положения руля.</div>
+            <div class="srv-price-wrap">
+              <div class="srv-price">от 50 BYN</div>
+              <div class="srv-note">ориентир, точная цена после осмотра</div>
+            </div>
+            <button type="button" class="btn btn-secondary btn-sm" data-pick-service="Развал-схождение">Записаться</button>
+          </div>
+
+          <div class="price-row">
+            <div>
+              <div class="srv-title">Регулировка фар</div>
+              <div class="srv-tag">Настройка ближнего и дальнего света</div>
+            </div>
+            <div class="srv-desc">Выставление светотеневой границы на приборе, проверка симметрии пучка, подготовка к прохождению техосмотра.</div>
+            <div class="srv-price-wrap">
+              <div class="srv-price">от 25 BYN</div>
+              <div class="srv-note">ориентир, точная цена после осмотра</div>
+            </div>
+            <button type="button" class="btn btn-secondary btn-sm" data-pick-service="Регулировка фар">Записаться</button>
+          </div>
+
+          <div class="price-row">
+            <div>
+              <div class="srv-title">Компьютерная диагностика</div>
+              <div class="srv-tag">Чтение блоков и параметров работы</div>
+            </div>
+            <div class="srv-desc">Сканирование ошибок двигателя, ABS, подушек и других систем, разбор текущих показаний датчиков и понятные рекомендации.</div>
+            <div class="srv-price-wrap">
+              <div class="srv-price">от 40 BYN</div>
+              <div class="srv-note">ориентир, точная цена после осмотра</div>
+            </div>
+            <button type="button" class="btn btn-secondary btn-sm" data-pick-service="Компьютерная диагностика">Записаться</button>
+          </div>
+
+          <div class="price-row">
+            <div>
+              <div class="srv-title">Автоэлектрик</div>
+              <div class="srv-tag">Поиск неисправностей и ремонт цепей</div>
+            </div>
+            <div class="srv-desc">Диагностика утечек тока, поиск обрывов и коротких замыканий, ремонт проводки, стартера, генератора, освещения и разъёмов.</div>
+            <div class="srv-price-wrap">
+              <div class="srv-price">от 50 BYN</div>
+              <div class="srv-note">ориентир, точная цена после осмотра</div>
+            </div>
+            <button type="button" class="btn btn-secondary btn-sm" data-pick-service="Автоэлектрик">Записаться</button>
+          </div>
+
+          <div class="price-foot">
+            <span>Указаны предварительные расценки по Минску для ознакомления. Итоговая сумма зависит от марки авто, состояния крепежа и объёма работ.</span>
+            <a href="tel:+375291505003" style="font-weight: 600; color: var(--accent); text-decoration: none;">Уточнить по телефону</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="quiz-section" id="quiz">
+      <div class="container">
+        <div class="quiz-card">
+          <div class="quiz-top">
+            <h2>Калькулятор-заявка за 3 шага</h2>
+            <span class="quiz-counter" id="quizCounter">Шаг 1 из 3</span>
+          </div>
+          <div class="progress-track" aria-hidden="true">
+            <div class="progress-fill" id="quizProgress"></div>
+          </div>
+          <div id="quizMount" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="info-section" id="contacts">
+      <div class="container info-grid">
+        <div class="panel">
+          <h2>Как проходит визит</h2>
+          <ol class="step-list">
+            <li>
+              <span class="step-num">1</span>
+              <div>
+                <strong>Заявка или звонок</strong>
+                <span>Называете марку автомобиля и задачу. Оговариваем удобное окно и предварительный ориентир.</span>
+              </div>
+            </li>
+            <li>
+              <span class="step-num">2</span>
+              <div>
+                <strong>Осмотр на месте</strong>
+                <span>Мастер проверяет узел или электрику, после чего называет точную стоимость и время работ до старта.</span>
+              </div>
+            </li>
+            <li>
+              <span class="step-num">3</span>
+              <div>
+                <strong>Выполнение и выдача</strong>
+                <span>После согласования проводим регулировку или ремонт, показываем результат и даём рекомендации.</span>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="panel">
+          <h2>Контакты автосервиса</h2>
+          <dl class="contact-dl">
+            <div>
+              <dt>Адрес</dt>
+              <dd>
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=%D1%83%D0%BB.+%D0%A1%D0%BA%D1%80%D1%8B%D0%B3%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0+39%2F10+%D0%9C%D0%B8%D0%BD%D1%81%D0%BA" target="_blank" rel="noopener">
+                  ул. Скрыганова, 39/10, Минск
+                </a>
+              </dd>
+            </div>
+            <div>
+              <dt>Телефон для записи</dt>
+              <dd><a href="tel:+375291505003">+375 29 150-50-03</a></dd>
+            </div>
+            <div>
+              <dt>Оценка на Google Картах</dt>
+              <dd>4.0 из 5 (310 отзывов)</dd>
+            </div>
+          </dl>
+          <a class="btn btn-primary btn-block" href="tel:+375291505003">Позвонить в Карлайф</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>Автосервис «Карлайф» · ул. Скрыганова, 39/10, Минск · +375 29 150-50-03</div>
+      <div>Концепт-превью страницы. Контакты и услуги по данным Google Карт; цены ориентировочные.</div>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="previewModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <span class="modal-badge">Предпросмотр заявки</span>
+      <h3 id="modalTitle">Заявка сформирована</h3>
+      <p class="modal-desc">Предпросмотр: после запуска заявки приходят напрямую мастеру. Чтобы записаться прямо сейчас, позвоните по номеру +375 29 150-50-03.</p>
+      <pre class="modal-data" id="modalData"></pre>
+      <div class="modal-actions">
+        <a class="btn btn-primary" href="tel:+375291505003">Позвонить +375 29 150-50-03</a>
+        <button type="button" class="btn btn-secondary" id="modalCloseBtn">Закрыть</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const SERVICE_INFO = {
+        "Развал-схождение": "от 50 BYN",
+        "Регулировка фар": "от 25 BYN",
+        "Компьютерная диагностика": "от 40 BYN",
+        "Автоэлектрик": "от 50 BYN"
+      };
+
+      const QUIZ_STEPS = [
+        {
+          question: "Какая услуга нужна?",
+          options: [
+            { label: "Развал-схождение", hint: "от 50 BYN" },
+            { label: "Регулировка фар", hint: "от 25 BYN" },
+            { label: "Компьютерная диагностика", hint: "от 40 BYN" },
+            { label: "Автоэлектрик", hint: "от 50 BYN" }
+          ]
+        },
+        {
+          question: "Какой у вас автомобиль?",
+          options: [
+            { label: "Легковой (седан / хэтчбек / универсал)", hint: "" },
+            { label: "Кроссовер / внедорожник", hint: "" },
+            { label: "Микроавтобус / лёгкий коммерческий", hint: "" },
+            { label: "Уточню по телефону", hint: "" }
+          ]
+        },
+        {
+          question: "Когда удобно заехать?",
+          options: [
+            { label: "Сегодня или завтра", hint: "" },
+            { label: "На этой неделе", hint: "" },
+            { label: "В выходные", hint: "" },
+            { label: "Пока только прицениться", hint: "" }
+          ]
+        }
+      ];
+
+      const modal = document.getElementById("previewModal");
+      const modalData = document.getElementById("modalData");
+      const modalCloseBtn = document.getElementById("modalCloseBtn");
+      let lastFocused = null;
+
+      function openPreviewModal(lines) {
+        lastFocused = document.activeElement;
+        modalData.textContent = lines.join("\n");
+        modal.classList.add("open");
+        modalCloseBtn.focus();
+      }
+
+      function closePreviewModal() {
+        modal.classList.remove("open");
+        if (lastFocused && typeof lastFocused.focus === "function") {
+          lastFocused.focus();
+        }
+      }
+
+      modalCloseBtn.addEventListener("click", closePreviewModal);
+      modal.addEventListener("click", function (e) {
+        if (e.target === modal) {
+          closePreviewModal();
+        }
+      });
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && modal.classList.contains("open")) {
+          closePreviewModal();
+        }
+      });
+
+      document.querySelectorAll("[data-pick-service]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const picked = btn.getAttribute("data-pick-service");
+          const select = document.getElementById("qfService");
+          if (select && picked) {
+            select.value = picked;
+          }
+          const form = document.getElementById("quickForm");
+          if (form) {
+            form.scrollIntoView({ behavior: "smooth", block: "center" });
+            const nameInput = document.getElementById("qfName");
+            setTimeout(function () {
+              if (nameInput) nameInput.focus();
+            }, 350);
+          }
+        });
+      });
+
+      const LIMITS = { name: 80, phone: 30, comment: 600, service: 80 };
+      const PHONE_ALLOWED_RE = /^[+0-9 ()-]+$/;
+
+      function bindValidityReset(input) {
+        if (!input) return;
+        input.addEventListener("input", function () {
+          input.setCustomValidity("");
+        });
+      }
+
+      function validateLeadForm(form, nameInput, phoneInput, commentInput) {
+        const nameVal = String(nameInput.value || "").trim().slice(0, LIMITS.name);
+        const phoneVal = String(phoneInput.value || "").trim().slice(0, LIMITS.phone);
+        const commentVal = commentInput
+          ? String(commentInput.value || "").trim().slice(0, LIMITS.comment)
+          : "";
+
+        nameInput.setCustomValidity("");
+        phoneInput.setCustomValidity("");
+
+        if (nameVal.replace(/\s+/g, "").length < 2) {
+          nameInput.setCustomValidity("Введите имя (минимум 2 символа).");
+        }
+
+        const digitCount = (phoneVal.match(/\d/g) || []).length;
+        if (!phoneVal || !PHONE_ALLOWED_RE.test(phoneVal) || digitCount < 9) {
+          phoneInput.setCustomValidity("Введите корректный телефон: только цифры, +, пробелы, скобки и дефис (минимум 9 цифр).");
+        }
+
+        if (!form.reportValidity()) {
+          return null;
+        }
+
+        return { name: nameVal, phone: phoneVal, comment: commentVal };
+      }
+
+      const quickForm = document.getElementById("quickForm");
+      const qfName = document.getElementById("qfName");
+      const qfPhone = document.getElementById("qfPhone");
+      const qfCar = document.getElementById("qfCar");
+      bindValidityReset(qfName);
+      bindValidityReset(qfPhone);
+
+      quickForm.addEventListener("submit", function (e) {
+        e.preventDefault();
+        const data = validateLeadForm(quickForm, qfName, qfPhone, qfCar);
+        if (!data) return;
+
+        const fd = new FormData(quickForm);
+        const service = String(fd.get("service") || "").trim().slice(0, LIMITS.service);
+
+        openPreviewModal([
+          "Сервис: Автосервис Карлайф (ул. Скрыганова, 39/10)",
+          "Источник: Быстрая запись",
+          "Услуга: " + service,
+          "Имя: " + data.name,
+          "Телефон: " + data.phone,
+          "Авто / вопрос: " + (data.comment || "не указано")
+        ]);
+        quickForm.reset();
+      });
+
+      const quizMount = document.getElementById("quizMount");
+      const quizCounter = document.getElementById("quizCounter");
+      const quizProgress = document.getElementById("quizProgress");
+      let stepIndex = 0;
+      const answers = [];
+
+      function renderQuiz() {
+        const total = QUIZ_STEPS.length;
+        quizMount.innerHTML = "";
+
+        if (stepIndex < total) {
+          const step = QUIZ_STEPS[stepIndex];
+          quizCounter.textContent = "Шаг " + (stepIndex + 1) + " из " + total;
+          quizProgress.style.width = Math.round(((stepIndex + 1) / (total + 1)) * 100) + "%";
+
+          const q = document.createElement("div");
+          q.className = "quiz-question";
+          q.textContent = step.question;
+          quizMount.appendChild(q);
+
+          const grid = document.createElement("div");
+          grid.className = "quiz-options";
+          step.options.forEach(function (opt) {
+            const btn = document.createElement("button");
+            btn.type = "button";
+            btn.className = "quiz-opt" + (answers[stepIndex] === opt.label ? " selected" : "");
+
+            const labelSpan = document.createElement("span");
+            labelSpan.textContent = opt.label;
+            btn.appendChild(labelSpan);
+
+            if (opt.hint) {
+              const hintSpan = document.createElement("span");
+              hintSpan.className = "quiz-opt-sub";
+              hintSpan.textContent = opt.hint;
+              btn.appendChild(hintSpan);
+            }
+
+            btn.addEventListener("click", function () {
+              answers[stepIndex] = opt.label;
+              stepIndex += 1;
+              renderQuiz();
+            });
+            grid.appendChild(btn);
+          });
+          quizMount.appendChild(grid);
+
+          const nav = document.createElement("div");
+          nav.className = "quiz-nav";
+          if (stepIndex > 0) {
+            const backBtn = document.createElement("button");
+            backBtn.type = "button";
+            backBtn.className = "btn btn-secondary btn-sm";
+            backBtn.textContent = "Назад";
+            backBtn.addEventListener("click", function () {
+              stepIndex -= 1;
+              renderQuiz();
+            });
+            nav.appendChild(backBtn);
+          } else {
+            const note = document.createElement("span");
+            note.style.fontSize = "0.84rem";
+            note.style.color = "var(--ink-muted)";
+            note.textContent = "Выберите вариант, чтобы перейти дальше.";
+            nav.appendChild(note);
+          }
+          quizMount.appendChild(nav);
+          return;
+        }
+
+        quizCounter.textContent = "Готово";
+        quizProgress.style.width = "100%";
+
+        const pickedPrice = SERVICE_INFO[answers[0]] || "после осмотра";
+        const summary = document.createElement("div");
+        summary.className = "quiz-summary";
+        const strong = document.createElement("strong");
+        strong.textContent = "Выбрано: ";
+        summary.appendChild(strong);
+        summary.appendChild(
+          document.createTextNode(
+            answers.join(" · ") + ". Ориентир: " + pickedPrice + " (точная цена после осмотра)."
+          )
+        );
+        quizMount.appendChild(summary);
+
+        const form = document.createElement("form");
+        form.noValidate = true;
+
+        const row = document.createElement("div");
+        row.className = "quiz-contact-grid";
+
+        const nameWrap = document.createElement("div");
+        nameWrap.className = "field";
+        const nameLbl = document.createElement("label");
+        nameLbl.setAttribute("for", "qzName");
+        nameLbl.textContent = "Ваше имя";
+        const nameInp = document.createElement("input");
+        nameInp.id = "qzName";
+        nameInp.name = "name";
+        nameInp.type = "text";
+        nameInp.required = true;
+        nameInp.maxLength = LIMITS.name;
+        nameInp.autocomplete = "name";
+        nameInp.placeholder = "Как к вам обращаться";
+        bindValidityReset(nameInp);
+        nameWrap.append(nameLbl, nameInp);
+
+        const phoneWrap = document.createElement("div");
+        phoneWrap.className = "field";
+        const phoneLbl = document.createElement("label");
+        phoneLbl.setAttribute("for", "qzPhone");
+        phoneLbl.textContent = "Телефон";
+        const phoneInp = document.createElement("input");
+        phoneInp.id = "qzPhone";
+        phoneInp.name = "phone";
+        phoneInp.type = "tel";
+        phoneInp.required = true;
+        phoneInp.maxLength = LIMITS.phone;
+        phoneInp.autocomplete = "tel";
+        phoneInp.placeholder = "+375 __ ___-__-__";
+        bindValidityReset(phoneInp);
+        phoneWrap.append(phoneLbl, phoneInp);
+
+        row.append(nameWrap, phoneWrap);
+        form.appendChild(row);
+
+        const nav = document.createElement("div");
+        nav.className = "quiz-nav";
+
+        const resetBtn = document.createElement("button");
+        resetBtn.type = "button";
+        resetBtn.className = "btn-link-muted";
+        resetBtn.textContent = "Изменить ответы";
+        resetBtn.addEventListener("click", function () {
+          stepIndex = 0;
+          renderQuiz();
+        });
+
+        const submitBtn = document.createElement("button");
+        submitBtn.type = "submit";
+        submitBtn.className = "btn btn-primary";
+        submitBtn.textContent = "Показать предпросмотр заявки";
+
+        nav.append(resetBtn, submitBtn);
+        form.appendChild(nav);
+
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+          const data = validateLeadForm(form, nameInp, phoneInp, null);
+          if (!data) return;
+
+          openPreviewModal([
+            "Сервис: Автосервис Карлайф (ул. Скрыганова, 39/10)",
+            "Источник: Калькулятор-заявка (3 шага)",
+            "Услуга: " + String(answers[0] || "-").slice(0, LIMITS.service),
+            "Автомобиль: " + String(answers[1] || "-").slice(0, LIMITS.service),
+            "Срок: " + String(answers[2] || "-").slice(0, LIMITS.service),
+            "Ориентир: " + pickedPrice + " (точная цена после осмотра)",
+            "Имя: " + data.name,
+            "Телефон: " + data.phone
+          ]);
+          stepIndex = 0;
+          answers.length = 0;
+          renderQuiz();
+        });
+
+        quizMount.appendChild(form);
+      }
+
+      renderQuiz();
+    })();
+  </script>
+</body>
+</html>
